@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tilt.one — Welcome</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1>Tilt.one</h1>
+      <p class="tagline">Simple. Fast. Ready to launch.</p>
+      <p class="cta">
+        <a href="mailto:hello@tilt.one" class="btn">Contact us</a>
+        <a href="#about" class="btn ghost">About</a>
+      </p>
+    </div>
+  </header>
+
+  <main class="content container">
+    <section id="about">
+      <h2>About Tilt.one</h2>
+      <p>Placeholder intro copy — replace this with your mission, product, or service. Use this page as a temporary landing page while your full site is being built.</p>
+    </section>
+
+    <section id="features">
+      <h3>What we offer</h3>
+      <ul>
+        <li>Fast hosting on Vercel</li>
+        <li>Professional email: hello@tilt.one</li>
+        <li>Easy updates via Git</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> Tilt.one — Built with Vercel</p>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
